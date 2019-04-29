@@ -32,5 +32,4 @@ This code snippet will launch a simulated instance, and will spawn an OpenGL ren
 ***
 ## ROS Interface
 
-
 __Under Construction...__
