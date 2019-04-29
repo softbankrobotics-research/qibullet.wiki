@@ -12,10 +12,10 @@ pip install --user qibullet
 ```
 
 ## Tutorials
-Tutorials can be found here _(under construction)_. Additional code examples are also available [here](https://github.com/ProtolabSBRE/qibullet/tree/master/examples)
+Tutorials can be found [__here__](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials). Additional code examples are also available [__here__](https://github.com/ProtolabSBRE/qibullet/tree/master/examples)
 
 ## Documentation
-The documentation of the API can be found [here](https://protolabsbre.github.io/qibullet/api/)
+The documentation of the API can be found [__here__](https://protolabsbre.github.io/qibullet/api/)
 
 ## Citations
 Please cite qibullet if you use this repository in your publications:
