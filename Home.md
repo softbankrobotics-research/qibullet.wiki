@@ -16,3 +16,9 @@ Tutorials can be found here _(under construction)_. Additional code examples are
 
 ## Documentation
 The documentation of the API can be found [here](https://protolabsbre.github.io/qibullet/api/)
+
+## Citations
+Please cite qibullet if you use this repository in your publications:
+```
+paper coming soon...
+```
