@@ -16,7 +16,16 @@ python setup.py install --user
 
 ***
 ## Setting up the simulation environment
+### Simulation Manager
+The simulation can be launched using a __SimulationManager object__:
+```python
+from qibullet import SimulationManager
 
+if __name__ == "__main__":
+    client_id = simulation_manager = SimulationManager(gui=True)
+```
+
+This code snippet will launch a simulated instance, and will spawn an OpenGL rendering window.
 ***
 ## Interacting with the robot
 
