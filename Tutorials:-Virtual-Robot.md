@@ -51,4 +51,44 @@ The parameters are expressed in m/s for the translational speeds, and in rad/s f
 
 ## Sensing with a virtual robot
 
-### RGB cameras
+### Cameras
+To retrieve information from a robot's cameras, you have to subscribe to that specific camera:
+```python
+import cv2
+from qibullet import SimulationManager
+from qibullet import PepperVirtual
+
+
+if __name__ == "__main__":
+    simulation_manager = SimulationManager()
+    client = simulation_manager.launchSimulation(gui=True)
+    pepper = simulation_manager.spawnPepper(client, spawn_ground_plane=True)
+    
+    # Subscribing to the bottom RGB camera
+    pepper.subscribeCamera(PepperVirtual.ID_CAMERA_BOTTOM)
+
+    while True:
+        # Retrieving and displaying the synthetic image using OpenCV
+        img = pepper.getCameraFrame()
+        cv2.imshow("bottom camera", img)
+        cv2.waitKey(1)
+```
+
+The following cameras are available, and can be subscribed to using the _subscribeCamera_ method:
+* RGB top camera (ID_CAMERA_TOP)
+* RGB bottom camera (ID_CAMERA_BOTTOM)
+* Depth camera (ID_CAMERA_DEPTH)
+
+The _getCameraFrame_ method can then be used to retrieve a synthetic camera frame. The obtained RGB images have a ___np.uint8___ type, and the obtained depth images a ___np.uint16___ type. 
+
+### Lasers
+TODO
+
+### Joint positions
+TODO
+
+### Base position
+TODO
+
+### Self collisions
+TODO
