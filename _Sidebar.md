@@ -2,7 +2,7 @@
 * [Tutorials](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials)
     * [Installation](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-Installation)
     * [Setup](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-Setup)
-    * [Virtual Robot]
-    * [ROS Interface]
+    * [Virtual Robot](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-Virtual-Robot)
+    * [ROS Interface](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-ROS-Interface)
 * [API Documentation](https://protolabsbre.github.io/qibullet/api/)
 * [Examples](https://github.com/ProtolabSBRE/qibullet/tree/master/examples)
