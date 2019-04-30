@@ -35,7 +35,7 @@ pepper.moveTo(0.0, -1.0, 1.39, frame=PepperVirtual.FRAME_WORLD, _async=True)
 ```
 
 <p align="middle">
-    <img src="https://raw.githubusercontent.com/ProtolabSBRE/qibullet/master/ressources/pepper_moveTo.gif" align="middle" width="45%"/>
+    <img src="https://raw.githubusercontent.com/ProtolabSBRE/qibullet/master/ressources/pepper_moveTo.gif" align="middle" width="60%"/>
 </p>
 
 The base can be controlled in the __WORLD__ frame or in the __ROBOT__ frame, __synchronously__ or __asynchronously__. The user can also specify a speed in m/s, using the ___speed___ parameter.
