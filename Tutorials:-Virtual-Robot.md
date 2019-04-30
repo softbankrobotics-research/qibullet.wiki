@@ -77,7 +77,7 @@ if __name__ == "__main__":
 ```
 
 <p align="middle">
-    <img src="https://raw.githubusercontent.com/ProtolabSBRE/qibullet/master/ressources/images/pepper_rgb_cameras.png" align="middle" width="60%"/>
+    <img src="https://raw.githubusercontent.com/ProtolabSBRE/qibullet/master/ressources/short_top_cam.gif" align="middle" width="60%"/>
 </p>
 
 The RGB top and bottom cameras and the depth camera can be subscribed to using the _subscribeCamera_ method with one of the following parameters:
