@@ -65,14 +65,20 @@ if __name__ == "__main__":
     pepper = simulation_manager.spawnPepper(client, spawn_ground_plane=True)
     
     # Subscribing to the bottom RGB camera
-    pepper.subscribeCamera(PepperVirtual.ID_CAMERA_BOTTOM)
+    pepper.subscribeCamera(PepperVirtual.ID_CAMERA_TOP)
+
+    # Add other objects to the simulation...
 
     while True:
         # Retrieving and displaying the synthetic image using OpenCV
         img = pepper.getCameraFrame()
-        cv2.imshow("bottom camera", img)
+        cv2.imshow("synthetic top camera", img)
         cv2.waitKey(1)
 ```
+
+<p align="middle">
+    <img src="https://raw.githubusercontent.com/ProtolabSBRE/qibullet/master/ressources/images/pepper_rgb_cameras.png" align="middle" width="60%"/>
+</p>
 
 The RGB top and bottom cameras and the depth camera can be subscribed to using the _subscribeCamera_ method with one of the following parameters:
 > * ID_CAMERA_TOP
@@ -81,7 +87,7 @@ The RGB top and bottom cameras and the depth camera can be subscribed to using t
 
 The _getCameraFrame_ method can then be used to retrieve a synthetic camera frame. The obtained RGB images have a ___np.uint8___ type, and the obtained depth images a ___np.uint16___ type. When subscribing to the camera, the resolution can be set:
 ```python
-pepper.subscribeCamera(PepperVirtual.ID_CAMERA_TOP, resolution=Camera.K_QVGA)
+pepper.subscribeCamera(PepperVirtual.ID_CAMERA_BOTTOM, resolution=Camera.K_QVGA)
 ```
 
 The available resolutions are listed below:
