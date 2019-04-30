@@ -1,5 +1,4 @@
-## Setting up the simulation environment
-### Simulation Manager
+## Launching and stopping a simulation
 The simulation can be launched using two different modes, as pictured below.
 <p align="middle">
     <img src="https://raw.githubusercontent.com/ProtolabSBRE/qibullet/master/ressources/images/simulation_modes.png" align="middle" width="60%"/>
@@ -46,7 +45,11 @@ simulation_manager.stopSimulation(client_id)
 # Your code here...
 ```
 
-The methods can be called independently, _resetSimulation_ will remove all of the simulated objects in an instance but leave the instance running, while _stopSimulation_ will stop the instance. A Virtual Pepper can also be spawned using the simulation manager:
+The methods can be called independently, _resetSimulation_ will remove all of the simulated objects in an instance but leave the instance running, while _stopSimulation_ will stop the instance. 
+
+## Spawning a virtual robot in the simulation
+
+A Virtual Pepper can be spawned using the simulation manager:
 ```python
 from qibullet import SimulationManager
 from qibullet import PepperVirtual
