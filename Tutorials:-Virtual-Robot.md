@@ -106,7 +106,16 @@ The method will return a __CameraResolution__ object, containing the width and h
 
 
 ### Lasers
-TODO
+When calling the _subscribeLaser_ method, the virtual robot's base lasers are turned on. The lasers data can then be retreived:
+```python
+pepper.subscribeLaser()
+right_scan = pepper.getRightLaserValue()
+front_scan = pepper.getFrontLaserValue()
+left_scan = pepper.getLeftLaserValue()
+print(right_scan)
+print(front_scan)
+print(left_scan)
+```
 
 ### Joint positions
 TODO
