@@ -116,6 +116,7 @@ print(right_scan)
 print(front_scan)
 print(left_scan)
 ```
+TODO
 
 ### Joint positions
 TODO
