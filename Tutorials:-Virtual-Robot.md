@@ -136,10 +136,35 @@ The ROS framework and [RViz](http://wiki.ros.org/rviz) can be used to display th
 </p>
 
 ### Joint positions
-TODO
+The angular position of the robot's joints can be retrieved independently or simultaneously through the _getAnglesPosition_ method:
+```python
+angle_value = pepper.getAnglesPosition("HeadYaw")
+angle_list = pepper.getAnglesPosition(["HeadYaw", "HeadPitch"])
+
+print(angle_value)
+print(angle_list)
+``` 
+
+The snippet would return something similar to the following:
+```bash
+0.2
+[0.2, 0.1]
+```
 
 ### Base position
-TODO
+The position of the base in the __WORLD__ frame can be retrieved through the _getPosition_ method:
+```python
+x, y, theta = pepper.getPosition()
+```
 
 ### Self collisions
-TODO
+The _isSelfColliding_ method specifies if a link is colliding with the rest of the virtual Pepper robot:
+```python
+# Test if the r_wrist link is colliding with the model
+pepper.isSelfColliding("r_wrist")
+
+# Test if the RForeArm or LForeArm link is colliding with the model
+pepper.isSelfColliding(["RForeArm", "LForeArm"])
+``` 
+
+The method will return a Boolean value, true if a self collision is detected, false otherwise.
