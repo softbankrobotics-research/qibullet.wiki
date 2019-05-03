@@ -106,7 +106,12 @@ The method will return a __CameraResolution__ object, containing the width and h
 
 
 ### Lasers
-When calling the _subscribeLaser_ method, the virtual robot's base lasers are turned on. The lasers data can then be retreived:
+The lasers of the robot's base are represented in the following picture. When calling the _subscribeLaser_ method, the base lasers are turned on. The lasers data can then be retreived using three different methods:
+
+<p align="middle">
+    <img src="http://doc.aldebaran.com/2-5/_images/laser_horizontal.png" align="middle" width="55%"/>
+</p>
+
 ```python
 pepper.subscribeLaser()
 right_scan = pepper.getRightLaserValue()
@@ -116,7 +121,16 @@ print(right_scan)
 print(front_scan)
 print(left_scan)
 ```
-TODO
+
+The following result will be obtained if no object is detected. The range of the laser sensors is set to 3.0 meters, since no object is detected with the lasers, the returned lists will contain the value 3.0 for each laser.
+```bash
+[3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
+[3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
+[3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
+```
+
+The ROS framework and [RViz](http://wiki.ros.org/rviz) can be used to display the laser scans (see interfac)
+
 
 ### Joint positions
 TODO
