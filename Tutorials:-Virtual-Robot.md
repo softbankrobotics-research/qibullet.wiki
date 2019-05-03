@@ -129,8 +129,11 @@ The following result will be obtained if no object is detected. The range of the
 [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
 ```
 
-The ROS framework and [RViz](http://wiki.ros.org/rviz) can be used to display the laser scans (see interfac)
+The ROS framework and [RViz](http://wiki.ros.org/rviz) can be used to display the laser scans (see the [ROS Interface turorial](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-ROS-Interface)):
 
+<p align="middle">
+    <img src="https://raw.githubusercontent.com/ProtolabSBRE/qibullet/master/ressources/images/pepper_lasers_1.png" align="middle" width="60%"/>
+</p>
 
 ### Joint positions
 TODO
