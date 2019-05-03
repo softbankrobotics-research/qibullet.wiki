@@ -109,7 +109,7 @@ The method will return a __CameraResolution__ object, containing the width and h
 The lasers of the robot's base are represented in the following picture. When calling the _subscribeLaser_ method, the base lasers are turned on. The lasers data can then be retreived using three different methods:
 
 <p align="middle">
-    <img src="http://doc.aldebaran.com/2-5/_images/laser_horizontal.png" align="middle" width="55%"/>
+    <img src="http://doc.aldebaran.com/2-5/_images/laser_horizontal.png" align="middle" width="65%"/>
 </p>
 
 ```python
@@ -132,7 +132,7 @@ The following result will be obtained if no object is detected. The range of the
 The ROS framework and [RViz](http://wiki.ros.org/rviz) can be used to display the laser scans (see the [ROS Interface turorial](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-ROS-Interface)):
 
 <p align="middle">
-    <img src="https://raw.githubusercontent.com/ProtolabSBRE/qibullet/master/ressources/images/pepper_lasers_1.png" align="middle" width="60%"/>
+    <img src="https://raw.githubusercontent.com/ProtolabSBRE/qibullet/master/ressources/images/pepper_lasers_1.png" align="middle" width="65%"/>
 </p>
 
 ### Joint positions
