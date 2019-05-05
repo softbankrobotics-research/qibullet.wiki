@@ -120,14 +120,32 @@ left_scan = pepper.getLeftLaserValue()
 print(right_scan)
 print(front_scan)
 print(left_scan)
+pepper.unsubscribeLaser()
 ```
 
-The following result will be obtained if no object is detected. The range of the laser sensors is set to 3.0 meters, since no object is detected with the lasers, the returned lists will contain the value 3.0 for each laser.
+The following result will be obtained if no object is detected (The range of the laser sensors is set to 3.0 meters, since no object is detected with the lasers, the returned lists will contain the value 3.0 for each laser). The _unsubscribeLaser_ method will turn the lasers off.
 ```bash
 [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
 [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
 [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
 ```
+
+The _showLaser_ method allows to display the lasers in the bullet simulation, to better understand the obtained data:
+pepper.subscribeLaser()
+
+# Display the lasers
+pepper.showLaser(True)
+
+# Your code...
+
+# You don't need to visualize the lasers anymore
+pepper.showLaser()
+
+# Your code again...
+pepper.unsubscribeLaser()
+```
+
+__Image of the lasers in qibullet to be added__
 
 The ROS framework and [RViz](http://wiki.ros.org/rviz) can be used to display the laser scans (see the [ROS Interface turorial](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-ROS-Interface)):
 
