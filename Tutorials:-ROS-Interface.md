@@ -5,4 +5,48 @@ In this tutorial we will detail how to setup the __qibullet ROS wrapper__, allow
     <img src="http://wiki.ros.org/indigo?action=AttachFile&do=get&target=indigoigloo_600.png" width="40%" />
 </p> 
 
-## Installation
+## Installations
+Assuming that you installed __qibullet__, first download the meshes for your robot (the meshes will for instance be used by RViz to display your robot):
+```bash
+# Replace distribution by kinetic or indigo, and robot by pepper or nao
+sudo apt-get install ros-distribution-robot-meshes
+
+# For Pepper with ROS kinetic:
+sudo apt-get install ros-kinetic-pepper-meshes
+```
+
+You can then create a __catkin workspace__, and clone the following repositories in the workspace:
+* [__naoqi_driver__](https://github.com/ProtolabSBRE/naoqi_driver): the Protolab team's fork of the __naoqi_driver__ repository
+* [__naoqi_bridge_msgs__](https://github.com/ProtolabSBRE/naoqi_bridge_msgs): the Protolab team's fork of the __naoqi_bridge_msgs__ repository
+
+Once the repositories are cloned, compile and source your workspace.
+
+## Launching the wrapper
+Create a Python script, and launch a __qibullet__ simulation.
+```python
+import rospy
+from qibullet import PepperVirtual
+from qibullet import PepperRosWrapper
+from qibullet import SimulationManager
+
+if __name__ == "__main__":
+    simulation_manager = SimulationManager()
+    client = simulation_manager.launchSimulation(gui=True)
+    pepper = simulation_manager.spawnPepper(client, spawn_ground_plane=True)
+```
+
+You can then instantiate a __PepperRosWrapper__ object, and use it to launch the ROS wrapper:
+```python
+wrap = PepperRosWrapper()
+wrap.launchWrapper(pepper, "/naoqi_driver")
+```
+
+Notice the `"/naoqi_driver"` passed as a second argument to the _launchWrapper_ method: this string will be used as a namespace for some of the published and subscribed __ROS topics__. The topic names should be transparent whether you use __qibullet__ or __naoqi_driver__.
+
+For the sake of the tutorial, let's assume that you want to access to the top camera data within the __ROS framework__:
+```python
+pepper.subscribeCamera(PepperVirtual.ID_CAMERA_TOP)
+rospy.spin()
+```
+
+The data is published on a __ROS topic__, and the _spin_ method can be called. You can now launch that script __from a terminal where you sourced the aforementioned catkin workspace__, to launch a simulation interfaced with __ROS__.
