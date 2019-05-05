@@ -131,6 +131,7 @@ The following result will be obtained if no object is detected (The range of the
 ```
 
 The _showLaser_ method allows to display the lasers in the bullet simulation, to better understand the obtained data:
+```python
 pepper.subscribeLaser()
 
 # Display the lasers
