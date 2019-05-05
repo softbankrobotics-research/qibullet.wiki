@@ -4,3 +4,5 @@ In this tutorial we will detail how to setup an interface between __qibullet__ a
     <img src="http://wiki.ros.org/kinetic?action=AttachFile&do=get&target=kinetic.png" width="40%" />
     <img src="http://wiki.ros.org/indigo?action=AttachFile&do=get&target=indigoigloo_600.png" width="40%" />
 </p>
+
+## Installation
