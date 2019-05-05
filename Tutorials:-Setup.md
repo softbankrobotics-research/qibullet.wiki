@@ -65,7 +65,7 @@ if __name__ == "__main__":
 
     # Your code here...
 ```
-In this snippet, a virtual Pepper will be spawned in the _client_id_ instance, at the origin of the simulation world frame with no rotation on its base. A ground will also be spawned at the same time. By default, the ___translation___ and ___quaternion___ parameters are the one specified in the snippet: We could remove them from the example, it would not alter the code's output.\\
+In this snippet, a virtual Pepper will be spawned in the _client_id_ instance, at the origin of the simulation world frame with no rotation on its base. A ground will also be spawned at the same time. By default, the ___translation___ and ___quaternion___ parameters are the one specified in the snippet: We could remove them from the example, it would not alter the code's output.
 
 A virtual Pepper can also be spawned using the __PepperVirtual__ class directly, but the virtual environment needs to be launched first:
 ```python
