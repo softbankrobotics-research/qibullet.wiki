@@ -22,6 +22,16 @@ The name of the posture has to be specified, along with the percentage of the ma
 * "Stand"
 * "StandZero" (or "StandInit")
 
+The following postures are currently available for the NAO robot:
+* "Stand"
+* "StandInit"
+* "StandZero"
+* "Crouch"
+* "Sit"
+* "SitRelax"
+* "LyingBelly"
+* "LyingBack"
+
 ### Base control
 The base of the robot can be controlled via the _moveTo_ method, using positions:
 ```python
