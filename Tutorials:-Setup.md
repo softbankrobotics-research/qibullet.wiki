@@ -49,31 +49,44 @@ The methods can be called independently, _resetSimulation_ will remove all of th
 
 ## Spawning a virtual robot in the simulation
 
-A Virtual Pepper can be spawned using the simulation manager:
+A Virtual robot can be spawned using the simulation manager:
 ```python
 from qibullet import SimulationManager
 from qibullet import PepperVirtual
+from qibullet import NaoVirtual
 
 if __name__ == "__main__":
     simulation_manager = SimulationManager()
     client_id = simulation_manager.launchSimulation(gui=True)
     pepper = simulation_manager.spawnPepper(
         client_id,
-        translation=[0, 0, 0],
-        quaternion=[0, 0, 0, 1],
         spawn_ground_plane=True)
+
+    nao = simulation_manager.spawnNao(
+        client_id,
+        translation=[0, 2, 0],
+        quaternion=[0, 0, 0, 1])
 
     # Your code here...
 ```
-In this snippet, a virtual Pepper will be spawned in the _client_id_ instance, at the origin of the simulation world frame with no rotation on its base. A ground will also be spawned at the same time. By default, the ___translation___ and ___quaternion___ parameters are the one specified in the snippet: We could remove them from the example, it would not alter the code's output.
+In this snippet:
+* A virtual Pepper will be spawned in the _client_id_ instance, at the origin of the simulation world frame with no rotation on its base. A ground will also be spawned at the same time. 
+* A virtual NAO will be spawned in the _client_id_ instance, at the position [0, 2, 0] in the simulation world frame with no rotation.
 
-A virtual Pepper can also be spawned using the __PepperVirtual__ class directly, but the virtual environment needs to be launched first:
+By default, the ___translation___ and ___quaternion___ parameters are respectively set to [0, 0, 0] and [0, 0, 0, 1]. The __spawn_ground_plane__ parameter is set to False by default.
+
+A virtual robot can also be spawned using the __PepperVirtual__ or __NaoVirtual__ class directly, but the virtual environment needs to be launched first:
 ```python
 pepper = PepperVirtual()
+nao = NaoVirtual()
 
 pepper.loadRobot(
     translation=[0, 0, 0],
     quaternion=[0, 0, 0, 1],
+    physicsClientId=client_id)
+
+nao.loadRobot(
+    translation=[0, 2, 0],
     physicsClientId=client_id)
 
 # Your code here...
