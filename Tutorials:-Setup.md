@@ -49,7 +49,7 @@ The methods can be called independently, _resetSimulation_ will remove all of th
 
 ## Spawning a virtual robot in the simulation
 
-A Virtual robot can be spawned using the simulation manager:
+A virtual robot can be spawned using the simulation manager:
 ```python
 from qibullet import SimulationManager
 from qibullet import PepperVirtual
