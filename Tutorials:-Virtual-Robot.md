@@ -18,22 +18,22 @@ Typical [NAOqi postures](http://doc.aldebaran.com/2-5/family/pepper_technical/po
 pepper.goToPosture("Stand", 0.6)
 ```
 The name of the posture has to be specified, along with the percentage of the max speed to be applied onto the movement. The following postures are currently available for the virtual Pepper robot:
-* "Crouch"
-* "Stand"
-* "StandZero" (or "StandInit")
+> * "Crouch"
+> * "Stand"
+> * "StandZero" (or "StandInit")
 
 The following postures are currently available for the NAO robot:
-* "Stand"
-* "StandInit"
-* "StandZero"
-* "Crouch"
-* "Sit"
-* "SitRelax"
-* "LyingBelly"
-* "LyingBack"
+> * "Stand"
+> * "StandInit"
+> * "StandZero"
+> * "Crouch"
+> * "Sit"
+> * "SitRelax"
+> * "LyingBelly"
+> * "LyingBack"
 
 ### Base control
-The base of the robot can be controlled via the _moveTo_ method, using positions:
+The base of the Pepper robot can be controlled via the _moveTo_ method, using positions:
 ```python
 # Move to the specified [x, y, theta] coordinates in the robot frame, 
 # synchronous call
@@ -90,10 +90,14 @@ if __name__ == "__main__":
     <img src="https://raw.githubusercontent.com/ProtolabSBRE/qibullet/master/ressources/short_top_cam.gif" align="middle" width="80%"/>
 </p>
 
-The RGB top and bottom cameras and the depth camera can be subscribed to using the _subscribeCamera_ method with one of the following parameters:
+The RGB top and bottom cameras and the depth camera can be subscribed to using the _subscribeCamera_ method with one of the following parameters, on Pepper:
 > * ID_CAMERA_TOP
 > * ID_CAMERA_BOTTOM
 > * ID_CAMERA_DEPTH
+
+The RGB top and bottom cameras can be subscribed to on NAO using the following parameters:
+> * ID_CAMERA_TOP
+> * ID_CAMERA_BOTTOM
 
 The _getCameraFrame_ method can then be used to retrieve a synthetic camera frame. The obtained RGB images have a ___np.uint8___ type, and the obtained depth images a ___np.uint16___ type. When subscribing to the camera, the resolution can be set:
 ```python
@@ -118,7 +122,7 @@ __For now, only one camera can be subscribed at a time, meaning that you cannot 
 
 
 ### Lasers
-The lasers of the robot's base are represented in the following picture. When calling the _subscribeLaser_ method, the base lasers are turned on. The lasers data can then be retreived using three different methods:
+The lasers of the Pepper's base are represented in the following picture. When calling the _subscribeLaser_ method, the base lasers are turned on. The lasers data can then be retreived using three different methods:
 
 <p align="middle">
     <img src="http://doc.aldebaran.com/2-5/_images/laser_horizontal.png" align="middle" width="65%"/>
@@ -189,7 +193,7 @@ x, y, theta = pepper.getPosition()
 ```
 
 ### Self collisions
-The _isSelfColliding_ method specifies if a link is colliding with the rest of the virtual Pepper robot:
+The _isSelfColliding_ method specifies if a link is colliding with the rest of the virtual robot:
 ```python
 # Test if the r_wrist link is colliding with the model
 pepper.isSelfColliding("r_wrist")
