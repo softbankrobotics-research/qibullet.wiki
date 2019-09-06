@@ -1,4 +1,4 @@
-In this tutorial we will detail how to setup the __qibullet ROS wrapper__, allowing to connect __qibullet__ to the __ROS framework__ via a simple Python script. If you are not familiar with the __ROS__ framework, you might want to take a look at some [ROS tutorials](http://wiki.ros.org/ROS/Tutorials) before reading this one. The __ROS wrapper__ for __qibullet__ has been tested on [__ROS Kinetic__](http://wiki.ros.org/kinetic) and [__ROS Indigo__](http://wiki.ros.org/indigo).
+In this tutorial we will detail how to setup the __qiBullet ROS wrapper__, allowing to connect __qiBullet__ to the __ROS framework__ via a simple Python script. If you are not familiar with the __ROS__ framework, you might want to take a look at some [ROS tutorials](http://wiki.ros.org/ROS/Tutorials) before reading this one. The __ROS wrapper__ for __qiBullet__ has been tested on [__ROS Kinetic__](http://wiki.ros.org/kinetic) and [__ROS Indigo__](http://wiki.ros.org/indigo).
 
 <p align="middle">
     <img src="http://wiki.ros.org/kinetic?action=AttachFile&do=get&target=kinetic.png" width="40%" />
@@ -6,7 +6,7 @@ In this tutorial we will detail how to setup the __qibullet ROS wrapper__, allow
 </p> 
 
 ## Installations
-Assuming that you installed __qibullet__ and __ROS__, first download the meshes for your robot (the meshes will for instance be used by RViz to display your robot):
+Assuming that you installed __qiBullet__ and __ROS__, first download the meshes for your robot (the meshes will for instance be used by RViz to display your robot):
 ```bash
 # Replace distribution by kinetic or indigo, and robot by pepper or nao
 sudo apt-get install ros-distribution-robot-meshes
@@ -22,7 +22,7 @@ You can then create a __catkin workspace__, and clone the following repositories
 Once the repositories are cloned, compile and source your workspace.
 
 ## Launching the wrapper
-Create a Python script, and launch a __qibullet__ simulation.
+Create a Python script, and launch a __qiBullet__ simulation.
 ```python
 import rospy
 from qibullet import PepperVirtual
@@ -41,7 +41,7 @@ wrap = PepperRosWrapper()
 wrap.launchWrapper(pepper, "/naoqi_driver")
 ```
 
-Notice the `"/naoqi_driver"` passed as a second argument to the _launchWrapper_ method: this string will be used as a namespace for some of the published and subscribed __ROS topics__. The topic names should be transparent whether you use __qibullet__ or __naoqi_driver__.
+Notice the `"/naoqi_driver"` passed as a second argument to the _launchWrapper_ method: this string will be used as a namespace for some of the published and subscribed __ROS topics__. The topic names should be transparent whether you use __qiBullet__ or __naoqi_driver__.
 
 For the sake of the tutorial, let's assume that you want to access to the top camera data within the __ROS framework__:
 ```python
