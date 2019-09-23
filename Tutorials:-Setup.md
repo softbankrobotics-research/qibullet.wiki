@@ -52,6 +52,7 @@ The methods can be called independently, _resetSimulation_ will remove all of th
 A virtual robot can be spawned using the simulation manager:
 ```python
 from qibullet import SimulationManager
+from qibullet import RomeoVirtual
 from qibullet import PepperVirtual
 from qibullet import NaoVirtual
 
@@ -67,15 +68,20 @@ if __name__ == "__main__":
         translation=[0, 2, 0],
         quaternion=[0, 0, 0, 1])
 
+    romeo = simulation_manager.spawnRomeo(
+        client_id,
+        spawn_ground_plane=False)
+
     # Your code here...
 ```
 In this snippet:
 * A virtual Pepper will be spawned in the _client_id_ instance, at the origin of the simulation world frame with no rotation on its base. A ground will also be spawned at the same time. 
 * A virtual NAO will be spawned in the _client_id_ instance, at the position [0, 2, 0] in the simulation world frame with no rotation.
+* A virtual Romeo will be spawned in the _client_id_ instance, at the origin of the simulation world frame with no rotation.
 
 By default, the ___translation___ and ___quaternion___ parameters are respectively set to [0, 0, 0] and [0, 0, 0, 1]. The __spawn_ground_plane__ parameter is set to False by default.
 
-A virtual robot can also be spawned using the __PepperVirtual__ or __NaoVirtual__ class directly, but the virtual environment needs to be launched first:
+A virtual robot can also be spawned using the __PepperVirtual__, __NaoVirtual__ or __RomeoVirtual__ class directly, but the virtual environment needs to be launched first:
 ```python
 pepper = PepperVirtual()
 nao = NaoVirtual()
