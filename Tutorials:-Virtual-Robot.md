@@ -32,6 +32,11 @@ The following postures are currently available for the NAO robot:
 > * "LyingBelly"
 > * "LyingBack"
 
+The following postures are currently available for the Romeo robot:
+> * "Crouch"
+> * "Stand"
+> * "StandZero" (or "StandInit")
+
 ### Base control
 The base of the Pepper robot can be controlled via the _moveTo_ method, using positions:
 ```python
@@ -98,6 +103,11 @@ The RGB top and bottom cameras and the depth camera can be subscribed to using t
 The RGB top and bottom cameras can be subscribed to on NAO using the following parameters:
 > * ID_CAMERA_TOP
 > * ID_CAMERA_BOTTOM
+
+The RGB right and left cameras and the depth camera can be subscribed to on Romeo using the following parameters:
+> * ID_CAMERA_RIGHT
+> * ID_CAMERA_LEFT
+> * ID_CAMERA_DEPTH
 
 The _getCameraFrame_ method can then be used to retrieve a synthetic camera frame. The obtained RGB images have a ___np.uint8___ type, and the obtained depth images a ___np.uint16___ type. When subscribing to the camera, the resolution can be set:
 ```python
