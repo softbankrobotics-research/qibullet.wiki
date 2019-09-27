@@ -97,3 +97,28 @@ nao.loadRobot(
 
 # Your code here...
 ```
+
+
+## Removing a virtual robot from the simulation
+
+A spawned virtual robot can be removed from a simulated instance using the simulation manager:
+```python
+from qibullet import SimulationManager
+from qibullet import NaoVirtual
+
+if __name__ == "__main__":
+    simulation_manager = SimulationManager()
+    client_id = simulation_manager.launchSimulation(gui=True)
+    nao = simulation_manager.spawnNao(
+        client_id,
+        spawn_ground_plane=True)
+
+    # Your code here...
+
+    simulation_manager.removeNao(nao)
+```
+In this snippet: 
+* A virtual NAO will be spawned in the _client_id_ instance along with a ground plane.
+* The spawned NAO will be removed from the instance.
+
+The __NAO__, __Pepper__ and __Romeo__ robots can be removed from a simulated instance by respectively using the methods __removeNao__, __removePepper__ and __removeRomeo__
