@@ -1,5 +1,7 @@
 In this tutorial we will detail how to setup the __qiBullet ROS wrapper__, allowing to connect __qiBullet__ to the __ROS framework__ via a simple Python script. If you are not familiar with the __ROS__ framework, you might want to take a look at some [ROS tutorials](http://wiki.ros.org/ROS/Tutorials) before reading this one. The __ROS wrapper__ for __qiBullet__ has been tested on [__ROS Kinetic__](http://wiki.ros.org/kinetic) and [__ROS Indigo__](http://wiki.ros.org/indigo).
 
+__WARNING:__ For now, only the __Pepper__ robot can be connected to ROS, using the __PepperRosWrapper__ class.
+
 <p align="middle">
     <img src="http://wiki.ros.org/kinetic?action=AttachFile&do=get&target=kinetic.png" width="40%" />
     <img src="http://wiki.ros.org/indigo?action=AttachFile&do=get&target=indigoigloo_600.png" width="40%" />
