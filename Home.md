@@ -6,9 +6,15 @@ The following modules are required:
 * __numpy__
 * __pybullet__
 
+### Using pip
 The __qiBullet__ module can be installed via pip, for python 2.7 and python 3:
 ```bash
 pip install --user qibullet
+```
+### From source
+The module can also be install from source: clone the repository, select the branch that suits your needs, go to the root of the project and install the simulator with the following command:
+```shell
+python setup.py install --user
 ```
 
 ## Tutorials
