@@ -53,4 +53,10 @@ rospy.spin()
 
 (As specified in the [Virtual Robot section](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-Virtual-Robot), only one camera can be subscribed at a time, meaning that you cannot retrieve images from 2 different cameras simultaneously)
 
-The data is published on a __ROS topic__, and the _spin_ method can be called. You can now launch that script __from a terminal where you sourced the aforementioned catkin workspace__, to launch a simulation interfaced with __ROS__.
+The data is published on a __ROS topic__, and the _spin_ method can be called. Remember to stop the ROS wrapper before ending the program, to correctly stop the background processes:
+```python
+# Your code
+wrap.stopWrapper()
+```
+
+You can now launch that script __from a terminal where you sourced the aforementioned catkin workspace__, to launch a simulation interfaced with __ROS__.
