@@ -57,6 +57,7 @@ The data is published on a __ROS topic__, and the _spin_ method can be called. R
 ```python
 # Your code
 wrap.stopWrapper()
+simulation_manager.stopSimulation(client)
 ```
 
 You can now launch that script __from a terminal where you sourced the aforementioned catkin workspace__, to launch a simulation interfaced with __ROS__.
