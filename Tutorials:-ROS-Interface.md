@@ -37,7 +37,7 @@ if __name__ == "__main__":
     pepper = simulation_manager.spawnPepper(client, spawn_ground_plane=True)
 ```
 
-You can then instantiate a __PepperRosWrapper__ object, and use it to launch the ROS wrapper:
+You can then instantiate a __PepperRosWrapper__ object (respectively __NaoRosWrapper__ and __RomeoRosWrapper__ for Pepper and Nao), and use it to launch the ROS wrapper:
 ```python
 wrap = PepperRosWrapper()
 wrap.launchWrapper(pepper, "/naoqi_driver")
