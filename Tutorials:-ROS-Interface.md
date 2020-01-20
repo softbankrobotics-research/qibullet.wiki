@@ -1,8 +1,9 @@
-In this tutorial we will detail how to setup the __qiBullet ROS wrapper__, allowing to connect __qiBullet__ to the __ROS framework__ via a simple Python script. If you are not familiar with the __ROS__ framework, you might want to take a look at some [ROS tutorials](http://wiki.ros.org/ROS/Tutorials) before reading this one. The __ROS wrapper__ for __qiBullet__ has been tested on [__ROS Kinetic__](http://wiki.ros.org/kinetic) and [__ROS Indigo__](http://wiki.ros.org/indigo).
+In this tutorial we will detail how to setup the __qiBullet ROS wrapper__, allowing to connect __qiBullet__ to the __ROS framework__ via a simple Python script. If you are not familiar with the __ROS__ framework, you might want to take a look at some [ROS tutorials](http://wiki.ros.org/ROS/Tutorials) before reading this one. The __ROS wrapper__ for __qiBullet__ has been tested on [__ROS Kinetic__](http://wiki.ros.org/kinetic), [__ROS Indigo__](http://wiki.ros.org/indigo), and more recently [__ROS Melodic__](http://wiki.ros.org/melodic).
 
 __WARNING:__ The ROS wrappers are not covered by the unittests
 
 <p align="middle">
+    <img src="http://wiki.ros.org/melodic?action=AttachFile&do=get&target=melodic.jpg" width="40%" />
     <img src="http://wiki.ros.org/kinetic?action=AttachFile&do=get&target=kinetic.png" width="40%" />
     <img src="http://wiki.ros.org/indigo?action=AttachFile&do=get&target=indigoigloo_600.png" width="40%" />
 </p> 
