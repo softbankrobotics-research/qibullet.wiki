@@ -3,9 +3,9 @@ In this tutorial we will detail how to setup the __qiBullet ROS wrapper__, allow
 __WARNING:__ The ROS wrappers are not covered by the unittests
 
 <p align="middle">
-    <img src="http://wiki.ros.org/melodic?action=AttachFile&do=get&target=melodic.jpg" width="40%" />
-    <img src="http://wiki.ros.org/kinetic?action=AttachFile&do=get&target=kinetic.png" width="40%" />
-    <img src="http://wiki.ros.org/indigo?action=AttachFile&do=get&target=indigoigloo_600.png" width="40%" />
+    <img src="http://wiki.ros.org/melodic?action=AttachFile&do=get&target=melodic.jpg" width="28.6%" />
+    <img src="http://wiki.ros.org/kinetic?action=AttachFile&do=get&target=kinetic.png" width="34%" />
+    <img src="http://wiki.ros.org/indigo?action=AttachFile&do=get&target=indigoigloo_600.png" width="34%" />
 </p> 
 
 ## Installations
