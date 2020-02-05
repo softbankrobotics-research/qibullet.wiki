@@ -1,4 +1,4 @@
-__qiBullet__ is compatible with Python (2.7, 3.4, 3.5, 3.6). The following modules are required (please note that they will be automatically installed if you use pip):
+__qiBullet__ is compatible with Python (2.7, 3.5, 3.6, 3.7, 3.8). The following modules are required (please note that they will be automatically installed if you use pip):
 > * numpy
 > * pybullet
 
