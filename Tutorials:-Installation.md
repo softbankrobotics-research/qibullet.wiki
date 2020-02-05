@@ -12,3 +12,5 @@ Clone the __qiBullet__ repository, and install it on your computer:
 ```bash
 python setup.py install --user
 ```
+
+The installation of the additional resources will automatically be triggered if you try to spawn a Pepper, NAO or Romeo for the first time. If __qiBullet__ finds the additional resources in your local folder, the installation won't be triggered. The robot meshes are under a specific [license](https://github.com/ProtolabSBRE/qibullet/tree/master/qibullet/robot_data/LICENSE), you will need to agree to that license in order to install them.
