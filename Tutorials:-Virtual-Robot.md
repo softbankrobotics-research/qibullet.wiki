@@ -181,19 +181,23 @@ The ROS framework and [RViz](http://wiki.ros.org/rviz) can be used to display th
 </p>
 
 ### Joint positions
-The angular position of the robot's joints can be retrieved independently or simultaneously through the _getAnglesPosition_ method:
+The angular positions of the robot's joints can be retrieved independently or simultaneously through the _getAnglesPosition_ method:
 ```python
 angle_value = pepper.getAnglesPosition("HeadYaw")
 angle_list = pepper.getAnglesPosition(["HeadYaw", "HeadPitch"])
 
 print(angle_value)
 print(angle_list)
-``` 
+```
 
-The snippet would return something similar to the following:
-```bash
-0.2
-[0.2, 0.1]
+### Joint velocities
+The angular velocities of the robot's joints can be retrieved independently or simultaneously through the _getAnglesVelocity_ method:
+```python
+angle_value = pepper.getAnglesVelocity("HeadYaw")
+angle_list = pepper.getAnglesVelocity(["HeadYaw", "HeadPitch"])
+
+print(angle_value)
+print(angle_list)
 ```
 
 ### Base position
