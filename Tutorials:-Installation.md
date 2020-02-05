@@ -18,3 +18,5 @@ Clone the __qiBullet__ repository, and install it on your computer:
 ```bash
 python setup.py install --user
 ```
+
+(develop can also be specified as a parameter instead of install, allowing you to conveniently edit __qiBullet__'s code, and have the changes take effect immediately without re-installing the project)
