@@ -2,6 +2,12 @@ __qiBullet__ is compatible with Python (2.7, 3.4, 3.5, 3.6). The following modul
 > * numpy
 > * pybullet
 
+Additional ressources (robot meshes and URDFs) are required in order to be able to spawn a Pepper, NAO or Romeo robot in the simulation. These extra ressources will be installed in your home folder:
+* `/home/username/.qibullet` on Linux and macOS
+* `C:\Users\username\.qibullet` on Windows
+
+The installation of the additional resources will automatically be triggered if you try to spawn a Pepper, NAO or Romeo for the first time. If __qiBullet__ finds the additional resources in your local folder, the installation won't be triggered. The robot meshes are under a specific [license](https://github.com/ProtolabSBRE/qibullet/tree/master/qibullet/robot_data/LICENSE), you will need to agree to that license in order to install them.
+
 ## Using pip
 The __qiBullet__ module can be installed via pip, for python 2.7 and python 3:
 ```bash
@@ -12,5 +18,3 @@ Clone the __qiBullet__ repository, and install it on your computer:
 ```bash
 python setup.py install --user
 ```
-
-The installation of the additional resources will automatically be triggered if you try to spawn a Pepper, NAO or Romeo for the first time. If __qiBullet__ finds the additional resources in your local folder, the installation won't be triggered. The robot meshes are under a specific [license](https://github.com/ProtolabSBRE/qibullet/tree/master/qibullet/robot_data/LICENSE), you will need to agree to that license in order to install them.
