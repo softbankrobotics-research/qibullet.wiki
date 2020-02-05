@@ -1,11 +1,7 @@
 ## Introduction
 __qiBullet__ is a __Bullet-based__ python simulation for __SoftBank Robotics'__ robots. Currently, only the Pepper robot can be simulated.
 
-## Installation
-The following modules are required:
-* __numpy__
-* __pybullet__
-
+## Install via pip
 The __qiBullet__ module can be installed via pip, for python 2.7 and python 3:
 ```bash
 pip install --user qibullet
