@@ -7,9 +7,7 @@ The __qiBullet__ module can be installed via pip, for python 2.7 and python 3:
 pip install --user qibullet
 ```
 
-To install __qiBullet__ from sources, see the [installation tutorial](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-Installation)
-
-The installation of the additional resources will automatically be triggered if you try to spawn a Pepper, NAO or Romeo for the first time. If __qiBullet__ finds the additional resources in your local folder, the installation won't be triggered. The robot meshes are under a specific [license](https://github.com/ProtolabSBRE/qibullet/tree/master/qibullet/robot_data/LICENSE), you will need to agree to that license in order to install them.
+More details on __qiBullet__'s installation (installing from source, additional resources) are provided in the [installation tutorial](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-Installation).
 
 ## Tutorials
 Tutorials can be found [__here__](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials). Additional code examples are also available [__here__](https://github.com/ProtolabSBRE/qibullet/tree/master/examples)
