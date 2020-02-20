@@ -15,7 +15,7 @@ if __name__ == "__main__":
     # Your code here...
 ```
 
-This code snippet will launch a simulated instance, and will spawn an OpenGL rendering window. The ___gui___ parameter allows the user to choose between the __GUI__ or __DIRECT__ mode. You can theoretically launch an unlimited amount of simulated instance in __DIRECT__ mode (the limit is set by the computing power available), but only one at a time in __GUI__ mode.
+This code snippet will launch a simulated instance, and will spawn an OpenGL rendering window. The ___gui___ parameter allows the user to choose whether to display a graphical interface or not (__GUI__ or __DIRECT__ mode). You can theoretically launch an unlimited amount of simulated instance in headless - without a GUI - mode (the limit is set by the computing power available), but only one at a time with a GUI.
 
 <p align="middle">
     <img src="https://raw.githubusercontent.com/softbankrobotics-research/qibullet/master/resources/images/simulation_instances.png" align="middle" width="60%"/>
@@ -35,7 +35,27 @@ if __name__ == "__main__":
     # Your code here...
 ```
 
-In this snippet, we launch a simulation instance in __GUI__ mode, and _n_ instances in __DIRECT__ mode. Note that the _launchSimulation_ method will return the id of the created instance. The __SimulationManager__ object can also be used to reset or stop a simulated instance:
+In this snippet, we launch a simulation instance in __GUI__ mode, and _n_ instances in __DIRECT__ mode: the _launchSimulation_ method will return the id of the created instance. Please note that the _n_ created instances will run in the same process and won't be parallelized.
+
+Since qibullet 1.4.0 the __shared_memory_server__ (experimental) feature allows you to parallelize the motion servers of your headless simulation instances, using the __SHARED_MEMORY_SERVER__ pybullet mode (see the [pybullet documentation](https://docs.google.com/document/d/10sXEhzFRSnvFcl3XxNGhnD4N2SedqwdAvK3dsihxVUA/edit#) for more details). This feature allows you to handle multiple instances much more efficiently. 
+
+<p align="middle">
+    <img src="https://user-images.githubusercontent.com/11226450/74962993-3fd01480-5411-11ea-94cb-5a12025c6c83.png" align="middle" width="75%"/>
+</p>
+
+The above graph describes a simple comparison between the headless modes when handling multiple instances. __Be aware that this feature is computationally expensive, always create strictly less instances than you number of CPU cores__. The following snippet describes how to create two instances in that mode:
+```python
+simulation_manager = SimulationManager()
+client_a = simulation_manager.launchSimulation(gui=False, use_shared_memory=True)
+client_b = simulation_manager.launchSimulation(gui=False, use_shared_memory=True)
+
+# Your code here...
+
+simulation_manager.stopSimulation(client_a)
+simulation_manager.stopSimulation(client_b)
+```
+
+The __SimulationManager__ object can also be used to reset or stop a simulated instance:
 ```python
 simulation_manager = SimulationManager()
 client_id = simulation_manager.launchSimulation(gui=True)
@@ -45,7 +65,7 @@ simulation_manager.stopSimulation(client_id)
 # Your code here...
 ```
 
-The methods can be called independently, _resetSimulation_ will remove all of the simulated objects in an instance but leave the instance running, while _stopSimulation_ will stop the instance. 
+The methods can be called independently, _resetSimulation_ will remove all of the simulated objects in an instance but leave the instance running, while _stopSimulation_ will stop the instance.
 
 ## Spawning a virtual robot in the simulation
 
