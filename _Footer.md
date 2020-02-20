@@ -1,1 +1,1 @@
-qibullet is under the [Apache-2.0 License](https://github.com/ProtolabSBRE/qibullet/blob/develop/LICENSE)
+qibullet is under the [Apache-2.0 License](https://github.com/softbankrobotics-research/qibullet/blob/develop/LICENSE)
