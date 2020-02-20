@@ -7,13 +7,13 @@ The __qiBullet__ module can be installed via pip, for python 2.7 and python 3:
 pip install --user qibullet
 ```
 
-More details on __qiBullet__'s installation (installing from source, additional resources) are provided in the [installation tutorial](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-Installation).
+More details on __qiBullet__'s installation (installing from source, additional resources) are provided in the [installation tutorial](https://github.com/softbankrobotics-research/qibullet/wiki/Tutorials:-Installation).
 
 ## Tutorials
-Tutorials can be found [__here__](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials). Additional code examples are also available [__here__](https://github.com/ProtolabSBRE/qibullet/tree/master/examples)
+Tutorials can be found [__here__](https://github.com/softbankrobotics-research/qibullet/wiki/Tutorials). Additional code examples are also available [__here__](https://github.com/softbankrobotics-research/qibullet/tree/master/examples)
 
 ## Documentation
-The documentation of the API can be found [__here__](https://protolabsbre.github.io/qibullet/api/)
+The documentation of the API can be found [__here__](https://softbankrobotics-research.github.io/qibullet/api/)
 
 ## Citations
 Please cite qiBullet if you use this repository in your publications:
