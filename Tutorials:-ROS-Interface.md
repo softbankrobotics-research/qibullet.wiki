@@ -18,11 +18,26 @@ sudo apt-get install ros-distribution-robot-meshes
 sudo apt-get install ros-kinetic-pepper-meshes
 ```
 
-You can then create a __catkin workspace__, and clone the following repositories in the workspace:
-* [__naoqi_driver__](https://github.com/softbankrobotics-research/naoqi_driver): the Protolab team's fork of the __naoqi_driver__ repository
-* [__naoqi_bridge_msgs__](https://github.com/softbankrobotics-research/naoqi_bridge_msgs): the Protolab team's fork of the __naoqi_bridge_msgs__ repository
+Then install naoqi_libqi and naoqi_libqicore:
+```bash
+# Replace distribution by melodic, kinetic or indigo
+sudo apt-get install ros-distribution-naoqi-libqi
+sudo apt-get install ros-distribution-naoqi-libqicore
+```
 
-Once the repositories are cloned, compile and source your workspace.
+You can then install naoqi_driver (bridge between ROS and naoqi) and naoqi_bridge_msgs. To do so, you can either: 
+* Use the official packages provided by [ros-naoqi](https://github.com/ros-naoqi) using apt-get (you can also build them from source):
+```bash
+# Replace distribution by melodic, kinetic or indigo
+sudo apt-get install ros-distribution-naoqi-driver
+sudo apt-get install ros-distribution-naoqi-bridge-msgs
+```
+
+* Or use the [softbankrobotics-research](https://github.com/softbankrobotics-research) fork (build from source):
+  * Create a __catkin workspace__
+  * Clone [__naoqi_driver__](https://github.com/softbankrobotics-research/naoqi_driver), the fork of the __naoqi_driver__ repository in the workspace
+  * Clone [__naoqi_bridge_msgs__](https://github.com/softbankrobotics-research/naoqi_bridge_msgs), the fork of the __naoqi_bridge_msgs__ repository in the workspace
+  * Once the repositories are cloned, compile and source your workspace.
 
 ## Launching the wrapper
 Create a Python script, and launch a __qiBullet__ simulation.
