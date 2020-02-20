@@ -2,7 +2,7 @@ __qiBullet__ is compatible with Python (2.7, 3.5, 3.6, 3.7, 3.8). The following 
 > * numpy
 > * pybullet
 
-Additional ressources (robot meshes and URDFs) are required in order to be able to spawn a Pepper, NAO or Romeo robot in the simulation. These extra ressources will be installed in your home folder:
+Additional resources (robot meshes and URDFs) are required in order to be able to spawn a Pepper, NAO or Romeo robot in the simulation. These extra resources will be installed in your home folder:
 * `/home/username/.qibullet` on Linux and macOS
 * `C:\Users\username\.qibullet` on Windows
 
