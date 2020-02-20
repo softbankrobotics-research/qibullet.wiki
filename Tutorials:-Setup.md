@@ -37,7 +37,7 @@ if __name__ == "__main__":
 
 In this snippet, we launch a simulation instance in __GUI__ mode, and _n_ instances in __DIRECT__ mode: the _launchSimulation_ method will return the id of the created instance. Please note that the _n_ created instances will run in the same process and won't be parallelized.
 
-Since qibullet 1.4.0 the __shared_memory_server__ (experimental) feature allows you to parallelize the motion servers of your headless simulation instances, using the __SHARED_MEMORY_SERVER__ pybullet mode (see the [pybullet documentation](https://docs.google.com/document/d/10sXEhzFRSnvFcl3XxNGhnD4N2SedqwdAvK3dsihxVUA/edit#) for more details). This feature allows you to handle multiple instances much more efficiently. 
+Since [qibullet 1.4.0](https://github.com/softbankrobotics-research/qibullet/releases/tag/1.4.0) the __shared_memory_server__ (experimental) feature allows you to parallelize the motion servers of your headless simulation instances, using the __SHARED_MEMORY_SERVER__ pybullet mode (see the [pybullet documentation](https://docs.google.com/document/d/10sXEhzFRSnvFcl3XxNGhnD4N2SedqwdAvK3dsihxVUA/edit#) for more details). This feature allows you to handle multiple instances much more efficiently. 
 
 <p align="middle">
     <img src="https://user-images.githubusercontent.com/11226450/74962993-3fd01480-5411-11ea-94cb-5a12025c6c83.png" align="middle" width="75%"/>
