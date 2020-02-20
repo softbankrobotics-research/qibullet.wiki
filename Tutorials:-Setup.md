@@ -1,7 +1,7 @@
 ## Launching and stopping a simulation
 The simulation can be launched using two different modes, as pictured below.
 <p align="middle">
-    <img src="https://raw.githubusercontent.com/ProtolabSBRE/qibullet/master/ressources/images/simulation_modes.png" align="middle" width="60%"/>
+    <img src="https://raw.githubusercontent.com/softbankrobotics-research/qibullet/master/ressources/images/simulation_modes.png" align="middle" width="60%"/>
 </p>
 
 The simulation can be launched using a __SimulationManager object__:
@@ -18,7 +18,7 @@ if __name__ == "__main__":
 This code snippet will launch a simulated instance, and will spawn an OpenGL rendering window. The ___gui___ parameter allows the user to choose between the __GUI__ or __DIRECT__ mode. You can theoretically launch an unlimited amount of simulated instance in __DIRECT__ mode (the limit is set by the computing power available), but only one at a time in __GUI__ mode.
 
 <p align="middle">
-    <img src="https://raw.githubusercontent.com/ProtolabSBRE/qibullet/master/ressources/images/simulation_instances.png" align="middle" width="60%"/>
+    <img src="https://raw.githubusercontent.com/softbankrobotics-research/qibullet/master/ressources/images/simulation_instances.png" align="middle" width="60%"/>
 </p>
 
 ```python
