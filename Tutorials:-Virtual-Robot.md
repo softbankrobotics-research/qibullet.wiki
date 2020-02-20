@@ -50,7 +50,7 @@ pepper.moveTo(0.0, -1.0, 1.39, frame=PepperVirtual.FRAME_WORLD, _async=True)
 ```
 
 <p align="middle">
-    <img src="https://raw.githubusercontent.com/softbankrobotics-research/qibullet/master/ressources/pepper_moveTo.gif" align="middle" width="60%"/>
+    <img src="https://raw.githubusercontent.com/softbankrobotics-research/qibullet/master/resources/pepper_moveTo.gif" align="middle" width="60%"/>
 </p>
 
 The base can be controlled in the __WORLD__ frame or in the __ROBOT__ frame, __synchronously__ or __asynchronously__. The user can also specify a speed in m/s, using the ___speed___ parameter.
@@ -92,7 +92,7 @@ if __name__ == "__main__":
 ```
 
 <p align="middle">
-    <img src="https://raw.githubusercontent.com/softbankrobotics-research/qibullet/master/ressources/short_top_cam.gif" align="middle" width="80%"/>
+    <img src="https://raw.githubusercontent.com/softbankrobotics-research/qibullet/master/resources/short_top_cam.gif" align="middle" width="80%"/>
 </p>
 
 The RGB top and bottom cameras and the depth camera can be subscribed to using the _subscribeCamera_ method with one of the following parameters, on Pepper:
@@ -177,7 +177,7 @@ __Image of the lasers in qibullet to be added__
 The ROS framework and [RViz](http://wiki.ros.org/rviz) can be used to display the laser scans (see the [ROS Interface turorial](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-ROS-Interface)):
 
 <p align="middle">
-    <img src="https://raw.githubusercontent.com/softbankrobotics-research/qibullet/master/ressources/images/pepper_lasers_1.png" align="middle" width="65%"/>
+    <img src="https://raw.githubusercontent.com/softbankrobotics-research/qibullet/master/resources/images/pepper_lasers_1.png" align="middle" width="65%"/>
 </p>
 
 ### Joint positions
