@@ -19,8 +19,8 @@ sudo apt-get install ros-kinetic-pepper-meshes
 ```
 
 You can then create a __catkin workspace__, and clone the following repositories in the workspace:
-* [__naoqi_driver__](https://github.com/ProtolabSBRE/naoqi_driver): the Protolab team's fork of the __naoqi_driver__ repository
-* [__naoqi_bridge_msgs__](https://github.com/ProtolabSBRE/naoqi_bridge_msgs): the Protolab team's fork of the __naoqi_bridge_msgs__ repository
+* [__naoqi_driver__](https://github.com/softbankrobotics-research/naoqi_driver): the Protolab team's fork of the __naoqi_driver__ repository
+* [__naoqi_bridge_msgs__](https://github.com/softbankrobotics-research/naoqi_bridge_msgs): the Protolab team's fork of the __naoqi_bridge_msgs__ repository
 
 Once the repositories are cloned, compile and source your workspace.
 
@@ -52,7 +52,7 @@ pepper.subscribeCamera(PepperVirtual.ID_CAMERA_TOP)
 rospy.spin()
 ```
 
-(As specified in the [Virtual Robot section](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-Virtual-Robot), only one camera can be subscribed at a time, meaning that you cannot retrieve images from 2 different cameras simultaneously)
+(As specified in the [Virtual Robot section](https://github.com/softbankrobotics-research/qibullet/wiki/Tutorials:-Virtual-Robot), only one camera can be subscribed at a time, meaning that you cannot retrieve images from 2 different cameras simultaneously)
 
 The data is published on a __ROS topic__, and the _spin_ method can be called. Remember to stop the ROS wrapper before ending the program, to correctly stop the background processes:
 ```python
