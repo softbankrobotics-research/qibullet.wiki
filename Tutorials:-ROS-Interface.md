@@ -11,7 +11,7 @@ __WARNING:__ The ROS wrappers are not covered by the unittests
 ## Installations
 Assuming that you installed __qiBullet__ and __ROS__, first download the meshes for your robot (the meshes will for instance be used by RViz to display your robot):
 ```bash
-# Replace distribution by kinetic or indigo, and robot by pepper or nao
+# Replace distribution by melodic, kinetic or indigo, and robot by pepper or nao
 sudo apt-get install ros-distribution-robot-meshes
 
 # For Pepper with ROS kinetic:
