@@ -77,3 +77,5 @@ simulation_manager.stopSimulation(client)
 ```
 
 You can now launch that script __from a terminal where you sourced the aforementioned catkin workspace__, to launch a simulation interfaced with __ROS__.
+
+__Precision:__ A roscore needs to exist before launching this script
