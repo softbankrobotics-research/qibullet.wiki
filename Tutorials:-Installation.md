@@ -14,9 +14,11 @@ The __qiBullet__ module can be installed via pip, for python 2.7 and python 3:
 pip install --user qibullet
 ```
 ## From source
-Clone the __qiBullet__ repository, and install it on your computer:
+Some resources (the meshes and their installers) are handled with git-lfs (large file storage). Before cloning the repo, make sure that you have [git-lfs](https://git-lfs.github.com/) installed. Clone the __qiBullet__ repository, and install it on your computer:
 ```bash
 python setup.py install --user
 ```
 
 (develop can also be specified as a parameter instead of install, allowing you to conveniently edit __qiBullet__'s code, and have the changes take effect immediately without re-installing the project)
+
+You will encounter a ``bad magic number error`` when installing the extra resources if git-lfs isn't correctly installed. To solve that error, install git-lfs, go the the repository folder, and type in ``git lfs pull``. This command will download the lfs resources, you can then resume installing __qiBullet__.
