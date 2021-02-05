@@ -142,3 +142,31 @@ In this snippet:
 * The spawned NAO will be removed from the instance.
 
 The __NAO__, __Pepper__ and __Romeo__ robots can be removed from a simulated instance by respectively using the methods __removeNao__, __removePepper__ and __removeRomeo__
+
+
+
+## Manual vs Auto stepping
+
+By default, when a simulation is launched with the simulation manager, simulation stepping is done automatically (in GUI or DIRECT mode). If one wants to manually step the simulation, the `auto_step` parameter should be set to False when launching the simulation. The simulation then needs to be stepped manually, using the `stepSimulation` method of the simulation manager.
+```python
+from qibullet import SimulationManager
+
+
+if __name__ == "__main__":
+    simulation_manager = SimulationManager()
+    client_id = simulation_manager.launchSimulation(gui=True, auto_step=False)
+
+    try:
+        while True:
+            # Your code here...
+            simulation_manager.stepSimulation(client)
+
+    except KeyboardInterrupt:
+        pass
+
+    simulation_manager.stopSimulation(client)
+```
+In this snippet: 
+* A simulation (with a GUI and manual stepping) is spawned.
+* A loop contains some user code, and the `stepSimulation` method, stepping the simulation.
+* The simulation is stopped.
