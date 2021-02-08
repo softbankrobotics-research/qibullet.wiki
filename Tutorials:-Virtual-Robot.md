@@ -177,13 +177,74 @@ pepper.showLaser()
 pepper.unsubscribeLaser()
 ```
 
-__Image of the lasers in qibullet to be added__
+<!-- Image of the lasers in qibullet to be added -->
 
 The ROS framework and [RViz](http://wiki.ros.org/rviz) can be used to display the laser scans (see the [ROS Interface turorial](https://github.com/ProtolabSBRE/qibullet/wiki/Tutorials:-ROS-Interface)):
 
 <p align="middle">
     <img src="https://raw.githubusercontent.com/softbankrobotics-research/qibullet/master/resources/images/pepper_lasers_1.png" align="middle" width="65%"/>
 </p>
+
+### Inertial Measurement Unit
+The Inertial Measurement Unit (IMU) of the Pepper robot is located in its base, while the IMUs of the NAO and Romeo are located in the robot's torsos.
+
+The IMU will measure:
+* Its angular velocity (in _rad/s_ in the world frame)
+* Its linear acceleration (in _m/s^2_ in the world frame)
+
+The following code snippet illustrates how to retrieve the IMU data (with a simulated NAO):
+```python
+# Subscribe to the IMU. By default, the frequency of the IMU is set to 100Hz
+nao.subscribeImu(frequency=100)
+
+# Get the angular velocity values
+gyro_values = nao.getImuGyroscopeValues()
+
+# Get the linear acceleration values
+acc_values = nao.getImuAccelerometerValues()
+
+# Or get both values at the same time
+gyro_values, acc_values = nao.getImuValues()
+
+# Unsubscribe from the IMU. Stopping the simulation will automatically
+# unsubscribe the IMU
+nao.unsubscribeImu()
+
+# The user can also decide to directly use the IMU object of the robot. The IMU
+# object can be obtained with nao.getImu()
+```
+
+### Force Sensitive Resistors
+The virtual NAO robot is equiped with Force Sensitive Resistors (FSRs) on its feet (8 FSRs, 4 per foot). These sensors measure a resistance change according to the pressure applied. 
+
+<p align="middle">
+    <img src="http://doc.aldebaran.com/2-5/_images/hardware_semelles.jpg" align="middle" width="50%"/>
+</p>
+A virtual FSR will return the weight detected on its Z axis. The measured value is given in kg (computed from the measured force on the Z axis and the gravity of the simulation)
+
+> :warning: The returned value is an approximation. Good practice: instead of the value itself, take into account the variation of the value, in order to detect any change at foot contact level.
+
+The following snippet illustrate how to retrieve the FSR values:
+```python
+from qibullet import NaoFsr  # Contains the id of the FSRs of the nao robot
+
+# code...
+
+# Get the value of the front left FSR of the left foot
+value = nao.getFsrValue(NaoFsr.LFOOT_FL)
+
+# Get the value of the rear right FSR of the right foot
+value = nao.getFsrValue(NaoFsr.RFOOT_RR)
+
+# Get all of the values of the FSRs of the left foot
+values = nao.getFsrValues(NaoFsr.LFOOT)
+
+# Get the total weight value on the FSRs of the right foot
+weight = nao.getTotalFsrValues(NaoFsr.RFOOT)
+
+# The user can retrieve the FSR handler of the robot and directly work with it.
+# The FsrHanlder object can be retrieved with nao.getFsrHandler()
+```
 
 ### Joint positions
 The angular positions of the robot's joints can be retrieved independently or simultaneously through the _getAnglesPosition_ method:
