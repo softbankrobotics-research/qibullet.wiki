@@ -35,7 +35,7 @@ if __name__ == "__main__":
     # Your code here...
 ```
 
-In this snippet, we launch a simulation instance in __GUI__ mode, and _n_ instances in __DIRECT__ mode: the _launchSimulation_ method will return the id of the created instance. Please note that the _n_ created instances will run in the same process and won't be parallelized.
+In this snippet, we launch a simulation instance in __GUI__ mode, and _n_ instances in __DIRECT__ mode: the `launchSimulation` method will return the id of the created instance. Please note that the _n_ created instances will run in the same process and won't be parallelized.
 
 Since [qibullet 1.4.0](https://github.com/softbankrobotics-research/qibullet/releases/tag/1.4.0) the __shared_memory_server__ (experimental) feature allows you to parallelize the motion servers of your headless simulation instances, using the __SHARED_MEMORY_SERVER__ pybullet mode (see the [pybullet documentation](https://docs.google.com/document/d/10sXEhzFRSnvFcl3XxNGhnD4N2SedqwdAvK3dsihxVUA/edit#) for more details). This feature allows you to handle multiple instances much more efficiently. 
 
@@ -65,7 +65,7 @@ simulation_manager.stopSimulation(client_id)
 # Your code here...
 ```
 
-The methods can be called independently, _resetSimulation_ will remove all of the simulated objects in an instance but leave the instance running, while _stopSimulation_ will stop the instance.
+The methods can be called independently, `resetSimulation` will remove all of the simulated objects in an instance but leave the instance running, while `stopSimulation` will stop the instance.
 
 By default, a simulated instance will have a gravity of -9.81m/s^2 on the world's Z axis. Calling the `getGravity` method of __SimulationManager__ (getting the gravity of a simulated instance) on a default simulated instance will henceforth return [0.0, 0.0, -9.81]. The gravity of said simulated instance can be updated with the `setGravity` method of __SimulationManager__:
 ```python
@@ -106,11 +106,11 @@ if __name__ == "__main__":
     # Your code here...
 ```
 In this snippet:
-* A virtual Pepper will be spawned in the _client_id_ instance, at the origin of the simulation world frame with no rotation on its base. A ground will also be spawned at the same time. 
-* A virtual NAO will be spawned in the _client_id_ instance, at the position [0, 2, 0] in the simulation world frame with no rotation.
-* A virtual Romeo will be spawned in the _client_id_ instance, at the origin of the simulation world frame with no rotation.
+* A virtual Pepper will be spawned in the `client_id` instance, at the origin of the simulation world frame with no rotation on its base. A ground will also be spawned at the same time. 
+* A virtual NAO will be spawned in the `client_id` instance, at the position [0, 2, 0] in the simulation world frame with no rotation.
+* A virtual Romeo will be spawned in the `client_id` instance, at the origin of the simulation world frame with no rotation.
 
-By default, the ___translation___ and ___quaternion___ parameters are respectively set to [0, 0, 0] and [0, 0, 0, 1]. The __spawn_ground_plane__ parameter is set to False by default.
+By default, the `translation` and `quaternion` parameters are respectively set to [0, 0, 0] and [0, 0, 0, 1]. The `spawn_ground_plane` parameter is set to False by default.
 
 A virtual robot can also be spawned using the __PepperVirtual__, __NaoVirtual__ or __RomeoVirtual__ class directly, but the virtual environment needs to be launched first:
 ```python
@@ -149,10 +149,10 @@ if __name__ == "__main__":
     simulation_manager.removeNao(nao)
 ```
 In this snippet: 
-* A virtual NAO will be spawned in the _client_id_ instance along with a ground plane.
+* A virtual NAO will be spawned in the `client_id` instance along with a ground plane.
 * The spawned NAO will be removed from the instance.
 
-The __NAO__, __Pepper__ and __Romeo__ robots can be removed from a simulated instance by respectively using the methods __removeNao__, __removePepper__ and __removeRomeo__
+The __NAO__, __Pepper__ and __Romeo__ robots can be removed from a simulated instance by respectively using the methods `removeNao`, `removePepper` and `removeRomeo`
 
 
 
