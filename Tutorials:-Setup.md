@@ -181,3 +181,6 @@ In this snippet:
 * A simulation (with a GUI and manual stepping) is spawned.
 * A loop contains some user code, and the `stepSimulation` method, stepping the simulation.
 * The simulation is stopped.
+
+## Documentation
+For a more complete overview of the __qiBullet__ API, please see the [API documentation](https://softbankrobotics-research.github.io/qibullet/api/).
