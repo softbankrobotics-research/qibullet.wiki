@@ -186,11 +186,11 @@ The ROS framework and [RViz](http://wiki.ros.org/rviz) can be used to display th
 </p>
 
 ### Inertial Measurement Unit
-The Inertial Measurement Unit (IMU) of the Pepper robot is located in its base, while the IMUs of the NAO and Romeo are located in the robot's torsos.
+The Inertial Measurement Unit (IMU) of the Pepper robot is located in its base, while the IMUs of the NAO and Romeo robots are located in their torsos.
 
 The IMU will measure:
-* Its angular velocity (in _rad/s_ in the world frame)
-* Its linear acceleration (in _m/s^2_ in the world frame)
+* The angular velocity of the associated link (in _rad/s_ in the world frame)
+* The linear acceleration of the associated link (in _m/s^2_ in the world frame)
 
 The following code snippet illustrates how to retrieve the IMU data (with a simulated NAO):
 ```python
@@ -207,7 +207,7 @@ acc_values = nao.getImuAccelerometerValues()
 gyro_values, acc_values = nao.getImuValues()
 
 # Unsubscribe from the IMU. Stopping the simulation will automatically
-# unsubscribe the IMU
+# unsubscribe from the IMU
 nao.unsubscribeImu()
 
 # The user can also decide to directly use the IMU object of the robot. The IMU
@@ -215,7 +215,7 @@ nao.unsubscribeImu()
 ```
 
 ### Force Sensitive Resistors
-The virtual NAO robot is equiped with Force Sensitive Resistors (FSRs) on its feet (8 FSRs, 4 per foot). These sensors measure a resistance change according to the pressure applied. 
+The virtual NAO robot is equiped with Force Sensitive Resistors (FSRs) on its feet (8 FSRs, 4 per foot). These sensors measure a resistance change according to the pressure applied on them.
 
 <p align="middle">
     <img src="http://doc.aldebaran.com/2-5/_images/hardware_semelles.jpg" align="middle" width="50%"/>
