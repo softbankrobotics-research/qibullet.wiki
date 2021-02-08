@@ -67,6 +67,17 @@ simulation_manager.stopSimulation(client_id)
 
 The methods can be called independently, _resetSimulation_ will remove all of the simulated objects in an instance but leave the instance running, while _stopSimulation_ will stop the instance.
 
+By default, a simulated instance will have a gravity of -9.81m/s^2 on the world's Z axis. Calling the `getGravity` method of __SimulationManager__ (getting the gravity of a simulated instance) on a default simulated instance will henceforth return [0.0, 0.0, -9.81]. The gravity of said simulated instance can be updated with the `setGravity` method of __SimulationManager__:
+```python
+client_id = simulation_manager.launchSimulation(gui=True)
+
+# Simulating things on the moon in the client_id instance
+simulation_manager.setGravity(client_id, [0.0, 0.0, -1.62])
+
+# Get the gravity of the client_id instance
+gravity = simulation_manager.getGravity(client_id)
+```
+
 ## Spawning a virtual robot in the simulation
 
 A virtual robot can be spawned using the simulation manager:
